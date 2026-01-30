@@ -1,0 +1,57 @@
+-- MySQL dump 10.13  Distrib 8.0.38, for Win64 (x86_64)
+--
+-- Host: 127.0.0.1    Database: c372_supermarketdb
+-- ------------------------------------------------------
+-- Server version	8.0.39
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!50503 SET NAMES utf8 */;
+/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;
+/*!40103 SET TIME_ZONE='+00:00' */;
+/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;
+/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
+/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
+
+--
+-- Table structure for table `history`
+--
+
+DROP TABLE IF EXISTS `history`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `history` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `user_id` int NOT NULL,
+  `product_id` int NOT NULL,
+  `product_name` varchar(255) NOT NULL,
+  `price` decimal(10,2) NOT NULL,
+  `quantity` int NOT NULL,
+  `total` decimal(10,2) NOT NULL,
+  `purchase_date` timestamp NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=54 DEFAULT CHARSET=latin1;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `history`
+--
+
+LOCK TABLES `history` WRITE;
+/*!40000 ALTER TABLE `history` DISABLE KEYS */;
+INSERT INTO `history` VALUES (1,3,1,'Apples',1.50,1,1.50,'2025-11-23 02:28:23'),(2,3,1,'Apples',1.50,1,1.50,'2025-11-23 02:28:23'),(3,3,1,'Apples',1.50,1,1.50,'2025-11-23 02:28:23'),(4,3,1,'Apples',1.50,1,1.50,'2025-11-23 02:30:19'),(5,3,1,'Apples',1.50,1,1.50,'2025-11-23 02:31:37'),(6,3,1,'Apples',1.50,1,1.50,'2025-11-23 02:45:54'),(7,3,1,'Apples',1.50,46,69.00,'2025-11-23 10:59:19'),(8,3,3,'Milk',3.50,45,157.50,'2025-11-23 10:59:19'),(9,5,1,'Apples',1.50,4,6.00,'2025-11-23 11:00:07'),(10,5,1,'Apples',1.50,26,39.00,'2025-11-24 03:01:45'),(11,5,1,'Apples',1.50,45,67.50,'2025-11-25 05:06:17'),(12,5,2,'Bananas',0.80,45,36.00,'2025-11-25 05:06:17'),(13,5,1,'Apples',1.50,45,67.50,'2025-11-25 05:55:33'),(14,5,1,'Apples',1.50,50,75.00,'2025-11-25 05:55:33'),(15,5,3,'Milk',3.50,1,3.50,'2025-11-25 05:55:33'),(16,3,1,'Apples',1.50,1,1.50,'2025-11-26 01:24:53'),(17,3,2,'Bananas',0.80,4,3.20,'2025-11-26 01:37:19'),(18,3,1,'Apple',1.50,1,1.50,'2025-11-30 15:00:48'),(19,3,1,'Apple',1.50,1,1.50,'2025-11-30 15:00:48'),(20,3,1,'Apple',1.50,1,1.50,'2025-11-30 15:00:48'),(21,3,1,'Apple',1.50,1,1.50,'2025-11-30 15:00:48'),(22,11,1,'Apple',1.50,1,1.50,'2025-11-30 15:20:04'),(23,11,1,'Apple',1.50,1,1.50,'2025-11-30 15:20:04'),(24,11,1,'Apple',1.50,1,1.50,'2025-11-30 15:20:04'),(25,11,1,'Apple',1.50,1,1.50,'2025-11-30 15:20:04'),(26,11,1,'Apple',1.50,1,1.50,'2025-11-30 15:20:04'),(27,11,1,'Apple',1.50,1,1.50,'2025-11-30 15:21:12'),(28,11,1,'Apple',1.50,1,1.50,'2025-11-30 15:21:54'),(29,11,2,'Bananas',0.80,1,0.80,'2025-11-30 15:27:42'),(30,11,1,'Apple',1.50,1,1.50,'2025-11-30 15:27:42'),(31,11,1,'Apple',1.50,5,7.50,'2025-11-30 15:32:21'),(32,11,1,'Apple',1.50,5,7.50,'2025-11-30 15:33:49'),(33,11,1,'Apple',1.50,1,1.50,'2025-11-30 15:33:49'),(34,11,1,'Apple',1.50,5,7.50,'2025-11-30 15:36:26'),(35,11,1,'Apple',1.50,1,1.50,'2025-11-30 15:36:26'),(36,11,1,'Apple',1.50,1,1.50,'2025-11-30 15:36:26'),(37,11,1,'Apple',1.50,5,7.50,'2025-11-30 15:41:27'),(38,11,1,'Apple',1.50,1,1.50,'2025-11-30 15:41:27'),(39,11,1,'Apple',1.50,1,1.50,'2025-11-30 15:41:27'),(40,11,1,'Apple',1.50,1,1.50,'2025-11-30 15:41:27'),(41,3,1,'Apple',1.50,1,1.50,'2025-11-30 15:41:52'),(42,3,1,'Apple',1.50,1,1.50,'2025-11-30 15:41:52'),(43,3,1,'Apple',1.50,1,1.50,'2025-11-30 15:41:52'),(44,3,1,'Apple',1.50,1,1.50,'2025-11-30 15:41:52'),(45,3,1,'Apple',1.50,1,1.50,'2025-11-30 15:41:52'),(46,3,1,'Apple',1.50,1,1.50,'2025-12-01 00:43:04'),(47,3,1,'Apple',1.50,1,1.50,'2025-12-01 00:43:04'),(48,3,1,'Apple',1.50,1,1.50,'2025-12-01 00:43:04'),(49,3,2,'Bananas',0.80,1,0.80,'2025-12-01 00:43:14'),(50,3,1,'Apple',1.50,1,1.50,'2025-12-01 13:39:37'),(51,3,1,'Apple',1.50,33,49.50,'2025-12-01 13:39:47'),(52,3,2,'Bananas',0.80,1,0.80,'2025-12-01 14:04:37'),(53,3,2,'Bananas',0.80,1,0.80,'2025-12-01 14:06:05');
+/*!40000 ALTER TABLE `history` ENABLE KEYS */;
+UNLOCK TABLES;
+/*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
+
+/*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+/*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
+/*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
+
+-- Dump completed on 2025-12-03 17:18:40
